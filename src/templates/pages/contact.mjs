@@ -1,4 +1,4 @@
-import { esc, whatsappUrl, crumbs } from '../components.mjs';
+import { instagramUrl, esc, whatsappUrl, crumbs } from '../components.mjs';
 
 export function contact({ site }) {
   return {
@@ -23,7 +23,7 @@ export function contact({ site }) {
         <ul class="facts">
           <li><strong>WhatsApp y teléfono</strong><a href="tel:+${site.whatsapp}">${esc(site.phone)}</a></li>
           <li><strong>Dirección</strong>${site.address.map(esc).join('<br>')}<br><a href="${esc(site.map)}" target="_blank" rel="noopener">Ver en el mapa</a></li>
-          <li><strong>Instagram</strong><a href="${esc(site.instagram)}" target="_blank" rel="noopener">@caprichoybienestar</a></li>
+          <li><strong>Instagram</strong><a href="${instagramUrl(site)}" target="_blank" rel="noopener">@${esc(site.instagram)}</a></li>
         </ul>
       </div>
     </section>`,

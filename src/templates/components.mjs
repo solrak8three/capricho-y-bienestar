@@ -6,6 +6,8 @@ export const esc = (s) =>
 export const whatsappUrl = (site) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
 
+export const instagramUrl = (site) => `https://www.instagram.com/${encodeURIComponent(site.instagram)}/`;
+
 const NAV = [
   { key: 'tratamientos', label: 'Tratamientos', path: 'tratamientos/' },
   { key: 'galeria', label: 'Galería', path: 'galeria/' },
@@ -26,7 +28,7 @@ export function header({ site, href, section }) {
     <nav class="nav" aria-label="Principal">
         ${links}
     </nav>
-    <a class="header-ig" href="${esc(site.instagram)}" target="_blank" rel="noopener" aria-label="Instagram de ${esc(site.name)}" title="Instagram">${instagramIcon}</a>
+    <a class="header-ig" href="${instagramUrl(site)}" target="_blank" rel="noopener" aria-label="Instagram de ${esc(site.name)}" title="Instagram">${instagramIcon}</a>
     <a class="btn header-cta" href="${whatsappUrl(site)}" target="_blank" rel="noopener">Pedir cita</a>
   </div>
 </header>`;
@@ -48,7 +50,7 @@ export function footer({ site, href, treatments }) {
       <ul class="footer-contact">
         <li>${whatsappIcon}<a href="${whatsappUrl(site)}" target="_blank" rel="noopener">${esc(site.phone)}</a></li>
         <li>${pinIcon}<span>${site.address.map(esc).join(', ')}<br><a href="${esc(site.map)}" target="_blank" rel="noopener">Cómo llegar</a></span></li>
-        <li>${smallInstagramIcon}<a href="${esc(site.instagram)}" target="_blank" rel="noopener">@caprichoybienestar</a></li>
+        <li>${smallInstagramIcon}<a href="${instagramUrl(site)}" target="_blank" rel="noopener">@${esc(site.instagram)}</a></li>
       </ul>
     </div>
     <div>
