@@ -3,8 +3,11 @@
 export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export const whatsappUrl = (site) =>
-  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
+// Con un tratamiento, el mensaje dice para cuál es la cita.
+export const whatsappUrl = (site, treatment) => {
+  const text = treatment ? `${site.whatsappText} para ${treatment.whatsappName}` : site.whatsappText;
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+};
 
 export const instagramUrl = (site) => `https://www.instagram.com/${encodeURIComponent(site.instagram)}/`;
 
@@ -16,7 +19,7 @@ const NAV = [
 
 const instagramIcon = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>';
 
-export function header({ site, href, section }) {
+export function header({ site, href, section, treatment }) {
   const links = NAV.map(
     (n) => `<a href="${href(n.path)}"${n.key === section ? ' aria-current="page"' : ''}>${n.label}</a>`,
   ).join('\n        ');
@@ -29,16 +32,17 @@ export function header({ site, href, section }) {
         ${links}
     </nav>
     <a class="header-ig" href="${instagramUrl(site)}" target="_blank" rel="noopener" aria-label="Instagram de ${esc(site.name)}" title="Instagram">${instagramIcon}</a>
-    <a class="btn header-cta" href="${whatsappUrl(site)}" target="_blank" rel="noopener">Pedir cita</a>
+    <a class="btn header-cta" href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">Pedir cita</a>
   </div>
 </header>`;
 }
 
 const whatsappIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.2 3 6.2 6.2 6.2l1.1-1.4-2-1-.9.7a4.4 4.4 0 0 1-2-2l.7-.9-1-2z"/></svg>';
+const phoneIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.8 4.6-2.2 1.6a12 12 0 0 0 6.2 6.2l1.6-2.2 4.6 1.8V19a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3 5.6a2 2 0 0 1 2-2.1z"/></svg>';
 const pinIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
 const smallInstagramIcon = instagramIcon.replace('width="20" height="20"', 'width="18" height="18"');
 
-export function footer({ site, href, treatments }) {
+export function footer({ site, href, treatments, treatment }) {
   const treatmentLinks = treatments
     .map((t) => `<li><a href="${href(`tratamientos/${t.slug}/`)}">${esc(t.name)}</a></li>`)
     .join('\n          ');
@@ -48,7 +52,7 @@ export function footer({ site, href, treatments }) {
       <a href="${href('')}" aria-label="${esc(site.fullName)}, inicio"><img src="${href('assets/img/logo.png')}" width="120" height="73" alt="${esc(site.name)}" loading="lazy"></a>
       <p class="footer-tagline">${esc(site.tagline)}</p>
       <ul class="footer-contact">
-        <li>${whatsappIcon}<a href="${whatsappUrl(site)}" target="_blank" rel="noopener">${esc(site.phone)}</a></li>
+        <li>${whatsappIcon}<a href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">${esc(site.phone)}</a></li>
         <li>${pinIcon}<span>${site.address.map(esc).join(', ')}<br><a href="${esc(site.map)}" target="_blank" rel="noopener">Cómo llegar</a></span></li>
         <li>${smallInstagramIcon}<a href="${instagramUrl(site)}" target="_blank" rel="noopener">@${esc(site.instagram)}</a></li>
       </ul>
@@ -81,12 +85,20 @@ export function footer({ site, href, treatments }) {
 </footer>`;
 }
 
-export function ctaBand({ site, title = 'Pide tu cita', text = 'Escríbenos por WhatsApp y te respondemos lo antes posible.' }) {
+// Barra fija inferior: solo se ve en móvil (style.css).
+export function mobileBar({ site, treatment }) {
+  return `<nav class="mobile-bar" aria-label="Contacto rápido">
+    <a class="btn" href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">${whatsappIcon}WhatsApp</a>
+    <a class="btn ghost" href="tel:+${site.whatsapp}">${phoneIcon}Llamar</a>
+  </nav>`;
+}
+
+export function ctaBand({ site, treatment, title = 'Pide tu cita', text = 'Escríbenos por WhatsApp y te respondemos lo antes posible.' }) {
   return `<section class="cta-band tint">
   <div class="wrap">
     <h2>${esc(title)}</h2>
     <p class="lead">${esc(text)}</p>
-    <a class="btn" href="${whatsappUrl(site)}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    <a class="btn" href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
   </div>
 </section>`;
 }

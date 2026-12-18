@@ -6,6 +6,7 @@ export function treatmentPage({ site, treatment: t }) {
     title: t.name,
     description: t.summary.slice(0, 160),
     section: 'tratamientos',
+    treatment: t,
     body: ({ href }) => `
     <section class="page-head">
       <div class="wrap">
@@ -41,6 +42,6 @@ export function treatmentPage({ site, treatment: t }) {
         ${t.closing ? `<div class="prose spaced"><p>${esc(t.closing)}</p></div>` : ''}
       </div>
     </section>
-${ctaBand({ site })}`,
+${ctaBand({ site, treatment: t })}`,
   };
 }

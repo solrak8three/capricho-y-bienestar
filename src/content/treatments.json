@@ -2,6 +2,7 @@
   {
     "slug": "indiba",
     "name": "INDIBA",
+    "whatsappName": "INDIBA",
     "short": "Tecnología de radiofrecuencia de última generación que estimula los procesos naturales de regeneración celular.",
     "summary": "Gracias a su exclusiva tecnología Proionic®, INDIBA estimula los procesos naturales del cuerpo, mejorando la circulación, regenerando los tejidos y reduciendo la inflamación desde la primera sesión. Ideal tanto para tratamientos estéticos (antiaging, reafirmación, celulitis) como para acelerar la recuperación muscular y aliviar el dolor, esta terapia no invasiva es segura, indolora y eficaz.",
     "image": "dsc-8458",
@@ -21,6 +22,7 @@
   {
     "slug": "luz-pulsada",
     "name": "Luz pulsada intensa",
+    "whatsappName": "luz pulsada intensa",
     "short": "Utiliza luz para tratar imperfecciones de la piel y realizar depilación.",
     "summary": "Los tratamientos con luz pulsada intensa (IPL) se utilizan para mejorar la apariencia de la piel y tratar diversas condiciones cutáneas. Esta tecnología emite pulsos de luz que penetran en la piel, ayudando a reducir manchas, rojeces y signos de envejecimiento, así como a eliminar vello no deseado de manera efectiva.",
     "image": "dsc-8574",
@@ -42,6 +44,7 @@
   {
     "slug": "tratamientos-de-cabina",
     "name": "Tratamientos de cabina",
+    "whatsappName": "un tratamiento de cabina",
     "short": "Cuidados estéticos personalizados que mejoran la apariencia de la piel.",
     "summary": "Los tratamientos de cabina ofrecen una amplia gama de opciones para el cuidado y la revitalización de la piel. Además, se pueden realizar tratamientos corporales que ayudan a tonificar y mejorar la apariencia de la piel, así como terapias específicas para combatir celulitis o flacidez.",
     "image": "dsc-8418",
@@ -63,6 +66,7 @@
   {
     "slug": "dermapen",
     "name": "Dermapen",
+    "whatsappName": "Dermapen",
     "short": "Estimula la regeneración celular y la producción de colágeno.",
     "summary": "El Dermapen se integra como parte de un conjunto de tratamientos enfocados en la regeneración y rejuvenecimiento de la piel facial. Estos sistemas se utilizan para potenciar la absorción de nutrientes a través de la piel, mejorando la eficacia de sueros y tratamientos específicos, como los que abordan problemas de acné, manchas, arrugas y flacidez.",
     "image": "dsc-8437",
@@ -85,6 +89,7 @@
   {
     "slug": "quiromasaje-terapeutico",
     "name": "Quiromasaje terapéutico",
+    "whatsappName": "quiromasaje terapéutico",
     "short": "Aliviar tensiones musculares, mejorar la circulación y promover la relajación.",
     "summary": "Estos masajes no solo favorecen la recuperación muscular y la movilidad, sino que también promueven la liberación de endorfinas, contribuyendo a una sensación de bienestar general. Al enfocarse en las necesidades específicas de cada persona, el masaje terapéutico se convierte en una herramienta clave para lograr un equilibrio entre el cuerpo y la mente.",
     "image": "dsc-8596",
@@ -109,6 +114,7 @@
   {
     "slug": "unas",
     "name": "Manicura y pedicura",
+    "whatsappName": "manicura y pedicura",
     "short": "Cuidado de las uñas, las cutículas y la piel circundante.",
     "summary": "La manicura incluye servicios como el cuidado de cutículas, limado y esmaltado de uñas. Por su parte, la pedicura no solo se ocupa de la estética de los pies, sino que también garantiza la eliminación de callosidades, el cuidado de la piel y la mejora de la circulación.",
     "image": null,
@@ -127,6 +133,7 @@
   {
     "slug": "lifting-de-cejas-y-pestanas",
     "name": "Lifting de cejas y pestañas",
+    "whatsappName": "lifting de cejas y pestañas",
     "short": "Elevar y dar forma. Proporcionar un efecto de mayor longitud y definición.",
     "summary": "Una forma efectiva de realzar la mirada y aportar un efecto rejuvenecedor al rostro. Este procedimiento, que levanta y define tanto las cejas como las pestañas, permite conseguir una expresión más abierta y fresca, adaptándose a las características faciales de cada cliente.",
     "image": null,

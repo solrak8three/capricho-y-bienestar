@@ -1,4 +1,4 @@
-import { esc, header, footer } from './components.mjs';
+import { esc, header, footer, mobileBar } from './components.mjs';
 
 // Envoltorio común de todas las páginas: <head>, cabecera, contenido y pie.
 export function layout({ site, treatments, page, body }) {
@@ -28,11 +28,12 @@ export function layout({ site, treatments, page, body }) {
 </head>
 <body>
   <a class="skip" href="#contenido">Ir al contenido</a>
-  ${header({ site, href, section: page.section })}
+  ${header({ site, href, section: page.section, treatment: page.treatment })}
   <main id="contenido">
 ${typeof body === 'function' ? body({ href }) : body}
   </main>
-  ${footer({ site, href, treatments })}
+  ${footer({ site, href, treatments, treatment: page.treatment })}
+  ${mobileBar({ site, treatment: page.treatment })}
 </body>
 </html>
 `;

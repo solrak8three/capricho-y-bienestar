@@ -150,6 +150,9 @@ blockquote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; t
 .footer-bar a { color: var(--muted); }
 .footer-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
 
+/* Barra fija de contacto (solo móvil) */
+.mobile-bar { display: none; }
+
 @media (max-width: 52rem) {
   .hero .wrap, .split, .twocol, .contact-grid, .footer-main { grid-template-columns: 1fr; }
   .split.reverse > :first-child { order: 0; }
@@ -163,10 +166,16 @@ blockquote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; t
   .nav { order: 3; width: 100%; margin-left: 0; flex-wrap: nowrap; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--line); padding-top: .6rem; }
   .nav a { font-size: .72rem; letter-spacing: .1em; }
 }
+@media (max-width: 40rem) {
+  html { scroll-padding-bottom: 5rem; }
+  body { padding-bottom: 4.5rem; }
+  .header-cta { display: none; }
+  .mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; display: flex; gap: .75rem; padding: .7rem 1rem; background: var(--bg); border-top: 1px solid var(--line); }
+  .mobile-bar .btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .5rem; letter-spacing: .1em; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
 @media (max-width: 24rem) {
   .brand img { width: 84px; }
-  .header-cta { padding: .55rem .8rem; letter-spacing: .1em; font-size: .72rem; }
   .header-ig { width: 2.2rem; height: 2.2rem; }
 }
