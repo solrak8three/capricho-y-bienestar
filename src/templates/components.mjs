@@ -12,6 +12,8 @@ const NAV = [
   { key: 'contacto', label: 'Contacto', path: 'contacto/' },
 ];
 
+const instagramIcon = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>';
+
 export function header({ site, href, section }) {
   const links = NAV.map(
     (n) => `<a href="${href(n.path)}"${n.key === section ? ' aria-current="page"' : ''}>${n.label}</a>`,
@@ -24,40 +26,55 @@ export function header({ site, href, section }) {
     <nav class="nav" aria-label="Principal">
         ${links}
     </nav>
+    <a class="header-ig" href="${esc(site.instagram)}" target="_blank" rel="noopener" aria-label="Instagram de ${esc(site.name)}" title="Instagram">${instagramIcon}</a>
     <a class="btn header-cta" href="${whatsappUrl(site)}" target="_blank" rel="noopener">Pedir cita</a>
   </div>
 </header>`;
 }
+
+const whatsappIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.2 3 6.2 6.2 6.2l1.1-1.4-2-1-.9.7a4.4 4.4 0 0 1-2-2l.7-.9-1-2z"/></svg>';
+const pinIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const smallInstagramIcon = instagramIcon.replace('width="20" height="20"', 'width="18" height="18"');
 
 export function footer({ site, href, treatments }) {
   const treatmentLinks = treatments
     .map((t) => `<li><a href="${href(`tratamientos/${t.slug}/`)}">${esc(t.name)}</a></li>`)
     .join('\n          ');
   return `<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <h2>${esc(site.fullName)}</h2>
-      <p>${site.address.map(esc).join('<br>')}</p>
-      <p><a href="${whatsappUrl(site)}" target="_blank" rel="noopener">WhatsApp ${esc(site.phone)}</a><br>
-      <a href="${esc(site.instagram)}" target="_blank" rel="noopener">Instagram</a></p>
+  <div class="wrap footer-main">
+    <div class="footer-brand">
+      <a href="${href('')}" aria-label="${esc(site.fullName)}, inicio"><img src="${href('assets/img/logo.png')}" width="120" height="73" alt="${esc(site.name)}" loading="lazy"></a>
+      <p class="footer-tagline">${esc(site.tagline)}</p>
+      <ul class="footer-contact">
+        <li>${whatsappIcon}<a href="${whatsappUrl(site)}" target="_blank" rel="noopener">${esc(site.phone)}</a></li>
+        <li>${pinIcon}<span>${site.address.map(esc).join(', ')}<br><a href="${esc(site.map)}" target="_blank" rel="noopener">Cómo llegar</a></span></li>
+        <li>${smallInstagramIcon}<a href="${esc(site.instagram)}" target="_blank" rel="noopener">@caprichoybienestar</a></li>
+      </ul>
     </div>
     <div>
       <h2>Tratamientos</h2>
-      <ul>
+      <ul class="footer-list footer-list--two">
           ${treatmentLinks}
       </ul>
     </div>
     <div>
       <h2>Información</h2>
-      <ul>
+      <ul class="footer-list">
         <li><a href="${href('galeria/')}">Galería</a></li>
         <li><a href="${href('contacto/')}">Contacto</a></li>
-        <li><a href="${href('aviso-legal/')}">Aviso legal</a></li>
-        <li><a href="${href('politica-privacidad/')}">Política de privacidad</a></li>
-        <li><a href="${href('politica-cookies/')}">Política de cookies</a></li>
       </ul>
     </div>
-    <p class="legalline">© ${site.year} ${esc(site.name)} · Foto: ${esc(site.photoCredit)}</p>
+  </div>
+  <div class="footer-bar">
+    <div class="wrap">
+      <p>© ${site.year} ${esc(site.fullName)}</p>
+      <ul class="footer-legal">
+        <li><a href="${href('aviso-legal/')}">Aviso legal</a></li>
+        <li><a href="${href('politica-privacidad/')}">Privacidad</a></li>
+        <li><a href="${href('politica-cookies/')}">Cookies</a></li>
+      </ul>
+      <p>Fotografías: ${esc(site.photoCredit)}</p>
+    </div>
   </div>
 </footer>`;
 }

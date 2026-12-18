@@ -23,6 +23,7 @@ export function gallery({ site, photos }) {
           )
           .join('\n        ')}
       </div>
+      <p class="more-ig"><a class="btn ghost" href="${site.instagram}" target="_blank" rel="noopener">Ver más en Instagram</a></p>
     </section>
 ${ctaBand({ site })}`,
   };
