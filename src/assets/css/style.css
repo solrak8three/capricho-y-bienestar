@@ -157,7 +157,7 @@ blockquote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; t
   .hero .wrap, .split, .twocol, .contact-grid, .footer-main { grid-template-columns: 1fr; }
   .split.reverse > :first-child { order: 0; }
   .hero figure { order: -1; }
-  .hero img { aspect-ratio: 4 / 3; }
+  .hero img { aspect-ratio: 1; max-height: 34rem; object-position: center top; }
   .site-header .wrap { gap: .6rem 1rem; padding-block: .8rem; }
   .brand { margin-right: auto; }
   .brand img { width: 96px; height: auto; }
