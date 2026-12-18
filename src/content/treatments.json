@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "indiba",
+    "name": "INDIBA",
+    "short": "Tecnología de radiofrecuencia de última generación que estimula los procesos naturales de regeneración celular.",
+    "summary": "Gracias a su exclusiva tecnología Proionic®, INDIBA estimula los procesos naturales del cuerpo, mejorando la circulación, regenerando los tejidos y reduciendo la inflamación desde la primera sesión. Ideal tanto para tratamientos estéticos (antiaging, reafirmación, celulitis) como para acelerar la recuperación muscular y aliviar el dolor, esta terapia no invasiva es segura, indolora y eficaz.",
+    "image": "dsc-8458",
+    "heading": "Descubre los beneficios del tratamiento INDIBA en nuestro centro",
+    "intro": [
+      "En Capricho trabajamos con INDIBA, una tecnología de radiofrecuencia de última generación que estimula los procesos naturales de regeneración celular desde el interior.",
+      "Gracias a su acción profunda y segura, conseguimos reafirmar la piel, reducir grasa localizada, mejorar la circulación y potenciar la luminosidad y elasticidad del tejido.",
+      "A diferencia de otros tratamientos, INDIBA no solo actúa en la superficie: reactiva el metabolismo celular, mejora la oxigenación y favorece la producción de colágeno y elastina, consiguiendo resultados visibles desde las primeras sesiones."
+    ],
+    "lists": [
+      { "title": "Tratamientos faciales INDIBA", "items": ["Rejuvenecimiento facial", "Reducción de arrugas y líneas de expresión", "Mejora de bolsas y ojeras", "Piel más firme y luminosa"] },
+      { "title": "Tratamientos corporales INDIBA", "items": ["Reafirmación y tonificación del cuerpo", "Reducción de celulitis y grasa localizada", "Mejora de la circulación y drenaje linfático", "Recuperación muscular y postparto"] }
+    ],
+    "closing": "En Capricho personalizamos cada sesión según las necesidades de tu piel para lograr los mejores resultados. Siente tu piel más viva, firme y radiante con INDIBA.",
+    "sections": []
+  },
+  {
+    "slug": "luz-pulsada",
+    "name": "Luz pulsada intensa",
+    "short": "Utiliza luz para tratar imperfecciones de la piel y realizar depilación.",
+    "summary": "Los tratamientos con luz pulsada intensa (IPL) se utilizan para mejorar la apariencia de la piel y tratar diversas condiciones cutáneas. Esta tecnología emite pulsos de luz que penetran en la piel, ayudando a reducir manchas, rojeces y signos de envejecimiento, así como a eliminar vello no deseado de manera efectiva.",
+    "image": "dsc-8574",
+    "heading": "Luz pulsada intensa",
+    "intro": [
+      "Descubre nuestros innovadores tratamientos de luz pulsada intensa, diseñados para atender diversas necesidades de la piel con eficacia y precisión. Desde la fotodepilación, que proporciona una solución duradera y suave para la eliminación del vello, hasta el rejuvenecimiento facial, que ayuda a restaurar la luminosidad y la firmeza de tu piel, cada tratamiento está orientado a realzar tu belleza natural.",
+      "Además, contamos con soluciones efectivas para el tratamiento del acné, así como para combatir las rojeces y manchas, asegurando que cada visita a nuestro salón sea una inversión en tu bienestar y confianza."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Fotodepilación IPL", "text": "Descubre la libertad de una piel suave y libre de vello con nuestro servicio de fotodepilación. Te ofrecemos una solución efectiva y duradera para eliminar el vello no deseado de forma rápida y segura. Podrás disfrutar de resultados visibles en pocas sesiones." },
+      { "title": "Rejuvenecimiento facial", "text": "Revitaliza tu rostro con nuestro tratamiento de rejuvenecimiento facial. Deja atrás los signos de la edad y da la bienvenida a una piel radiante y fresca. Devuélvele a tu piel su luminosidad y elasticidad natural." },
+      { "title": "Rosácea", "text": "La rosácea es una afección cutánea que causa enrojecimiento y sensibilidad en la piel, pero con nuestras soluciones personalizadas podrás reducir estos síntomas de forma efectiva." },
+      { "title": "Acné", "text": "Sabemos que el acné no solo afecta tu piel, sino también tu confianza. Nuestro tratamiento se basa en un enfoque integral, combinando tecnología avanzada y productos específicos para tu tipo de piel. No solo tratamos los brotes, sino que también buscamos desactivar su origen." },
+      { "title": "Melasma", "text": "Nuestro enfoque está diseñado para abordar el melasma desde distintas aristas, utilizando tratamientos personalizados que se adaptan a tus necesidades únicas. No se trata solo de ocultar, sino de transformar tu piel y devolverle su luminosidad natural." }
+    ]
+  },
+  {
+    "slug": "tratamientos-de-cabina",
+    "name": "Tratamientos de cabina",
+    "short": "Cuidados estéticos personalizados que mejoran la apariencia de la piel.",
+    "summary": "Los tratamientos de cabina ofrecen una amplia gama de opciones para el cuidado y la revitalización de la piel. Además, se pueden realizar tratamientos corporales que ayudan a tonificar y mejorar la apariencia de la piel, así como terapias específicas para combatir celulitis o flacidez.",
+    "image": "dsc-8418",
+    "heading": "Tratamientos de cabina",
+    "intro": [
+      "En nuestro salón te ofrecemos una amplia gama de tratamientos de cabina diseñados para realzar tu belleza natural y revitalizar tu piel. Desde limpiezas faciales con microdermoabrasión hasta innovadores tratamientos antioxidantes intensivos con vitamina C y reparadores de retinol, cada uno de nuestros servicios está pensado para proporcionarte resultados visibles y duraderos.",
+      "Descubre el placer de cuidar tu piel con nuestras soluciones hidratantes intensivas de ácido hialurónico y el exclusivo tratamiento antiedad Eternal. Deja que nuestros expertos te guíen hacia una piel radiante y revitalizada."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Limpieza facial con microabrasión", "text": "Se eliminan las células muertas y las impurezas, lo que ayuda a desobstruir los poros y a mejorar la textura de la piel. Este procedimiento estimula la regeneración celular, promoviendo un cutis más radiante." },
+      { "title": "Antioxidante intensivo de vitamina C", "text": "Procedimiento facial que utiliza una alta concentración de vitamina C para revitalizar la piel. Este poderoso antioxidante ayuda a neutralizar los radicales libres, ilumina el rostro, reduce manchas y arrugas y estimula la producción de colágeno." },
+      { "title": "Reparador intensivo de retinol", "text": "Tratamiento facial concentrado que utiliza retinol, una forma activa de vitamina A, para mejorar la apariencia de la piel. Ayuda a reducir arrugas, suavizar la textura y combatir el daño solar, promoviendo la renovación celular. Ideal para pieles envejecidas o con problemas." },
+      { "title": "Hidratante intensivo de ácido hialurónico", "text": "Procedimiento facial diseñado para aportar una profunda hidratación a la piel. Este potente humectante atrae y retiene la humedad, lo que ayuda a reducir la apariencia de líneas finas y mejorar la textura de la piel." },
+      { "title": "Antiedad Eternal", "text": "Regenerador intenso diseñado para combatir los signos visibles del envejecimiento. Utiliza una combinación de ingredientes activos que estimulan la renovación celular y mejoran la elasticidad de la piel. Trabaja desde las capas más profundas, promoviendo la producción de colágeno y elastina, lo que resulta en una piel más firme y tersa." }
+    ]
+  },
+  {
+    "slug": "dermapen",
+    "name": "Dermapen",
+    "short": "Estimula la regeneración celular y la producción de colágeno.",
+    "summary": "El Dermapen se integra como parte de un conjunto de tratamientos enfocados en la regeneración y rejuvenecimiento de la piel facial. Estos sistemas se utilizan para potenciar la absorción de nutrientes a través de la piel, mejorando la eficacia de sueros y tratamientos específicos, como los que abordan problemas de acné, manchas, arrugas y flacidez.",
+    "image": "dsc-8437",
+    "heading": "Dermapen",
+    "intro": [
+      "En Capricho nos apasiona resaltar la belleza única de cada persona. Nuestros innovadores tratamientos Dermapen utilizan microagujas para estimular la regeneración de la piel, ofreciendo resultados visibles que van desde la reducción de líneas de expresión hasta el aumento de la hidratación.",
+      "Personalizamos cada sesión para atender tus necesidades específicas, combinando cócteles multivitamínicos y ácido hialurónico para potenciar la luminosidad y frescura de tu piel."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Líneas de expresión, arrugas, ojeras, cicatrices y manchas", "text": "Mediante la creación de microcanales en la dermis, se estimula la producción de colágeno y elastina, promoviendo la regeneración celular y mejorando la textura y tono de la piel. Este tratamiento no solo atenúa las imperfecciones, sino que también revitaliza el rostro." },
+      { "title": "Cóctel multivitamínico + ácido hialurónico", "text": "Una experiencia revitalizante diseñada para nutrir y rejuvenecer la piel. Combina una mezcla potente de vitaminas y antioxidantes que trabajan para mejorar la textura, reducir líneas de expresión y mantener la piel suave y radiante. Ideal para todo tipo de piel." },
+      { "title": "Hidratación de labios", "text": "Una terapia con fórmulas ricas en ingredientes naturales y humectantes, diseñadas para penetrar profundamente en la piel de los labios, restaurando su elasticidad y frescura. Se aplica un exfoliante suave seguido de un sérum nutritivo, y se finaliza con un bálsamo labial." },
+      { "title": "Estimulación del crecimiento del cabello", "text": "Combina técnicas de masaje capilar con la aplicación de productos específicos enriquecidos con extractos naturales y nutrientes esenciales que favorecen la circulación sanguínea en el cuero cabelludo." },
+      { "title": "Tonificación y reducción · lipolítico anticelulitis", "text": "Tratamiento que ayuda a esculpir y definir la silueta de manera integral. A través de una combinación de masajes específicos, técnicas de drenaje y la aplicación de productos reafirmantes, esta terapia está diseñada para mejorar la circulación, reducir la apariencia de la celulitis y tonificar la piel." },
+      { "title": "Introducción al colágeno", "text": "Revitaliza tu piel y potencia su elasticidad de manera natural. Ideal para quienes buscan combatir los signos de la edad, este tratamiento mejorará tu luminosidad y suavidad. En Capricho te acompañamos en cada paso, asegurando que te sientas cómodo y satisfecho, con una confianza renovada y una belleza radiante." }
+    ]
+  },
+  {
+    "slug": "quiromasaje-terapeutico",
+    "name": "Quiromasaje terapéutico",
+    "short": "Aliviar tensiones musculares, mejorar la circulación y promover la relajación.",
+    "summary": "Estos masajes no solo favorecen la recuperación muscular y la movilidad, sino que también promueven la liberación de endorfinas, contribuyendo a una sensación de bienestar general. Al enfocarse en las necesidades específicas de cada persona, el masaje terapéutico se convierte en una herramienta clave para lograr un equilibrio entre el cuerpo y la mente.",
+    "image": "dsc-8596",
+    "heading": "Quiromasaje terapéutico",
+    "intro": [
+      "Estas terapias se centran en la manipulación manual de los tejidos del cuerpo para aliviar tensiones, mejorar la circulación y promover el bienestar general.",
+      "Este enfoque combina técnicas de masaje clásico, estiramientos y movilizaciones articulares para abordar dolencias específicas, como músculos tensos, contracturas o dolor crónico.",
+      "El quiromasaje no solo busca aliviar el dolor físico, sino también reducir el estrés y la ansiedad, favoreciendo la relajación y mejorando la calidad del sueño. Además, es especialmente beneficioso para deportistas, ya que ayuda en la recuperación muscular."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Masaje relajante", "text": "A través de suaves movimientos y técnicas que promueven la circulación, te ayudaremos a alcanzar un estado de profunda relajación y tranquilidad. Perfecto para liberar el estrés diario y mejorar tu bienestar general." },
+      { "title": "Masaje circulatorio", "text": "Utiliza movimientos rítmicos, suaves y enérgicos, como frotaciones y percusiones, que estimulan el flujo de sangre y ayudan a eliminar toxinas acumuladas. Su objetivo es aumentar la oxigenación de los tejidos, aliviar la sensación de pesadez en las piernas, reducir la retención de líquidos y mejorar la salud general del sistema circulatorio." },
+      { "title": "Masaje craneofacial", "text": "Técnica relajante que se centra en la zona de la cabeza, el rostro y el cuello, diseñada para liberar tensiones acumuladas y promover el bienestar general. A través de suaves maniobras y presiones en puntos estratégicos, estimula la circulación sanguínea, alivia el estrés y reduce la tensión muscular." },
+      { "title": "Masaje deportivo", "text": "Técnica terapéutica diseñada específicamente para atender las necesidades de los atletas y personas activas. Su objetivo principal es prevenir y tratar lesiones, así como mejorar el rendimiento físico y acelerar la recuperación después del ejercicio." },
+      { "title": "Masaje revitalizante y rejuvenecedor facial", "text": "Técnica de cuidado estético diseñada para mejorar la apariencia de la piel del rostro, promoviendo un aspecto más fresco, saludable y juvenil. Combina movimientos suaves y específicos que ayudan a estimular la circulación sanguínea y tonificar los músculos faciales." },
+      { "title": "Masaje anticelulítico", "text": "Se centra en estimular la circulación sanguínea y linfática en las zonas afectadas, con el objetivo de romper el tejido adiposo que causa la apariencia de «piel de naranja»." },
+      { "title": "Maderoterapia", "text": "Técnica de masaje terapéutico y estético que utiliza herramientas de madera para tratar diversas condiciones del cuerpo. Esta terapia se originó en Colombia y se ha popularizado en muchos otros países debido a sus beneficios en la reducción de la celulitis, la tonificación muscular y la mejora de la circulación." }
+    ]
+  },
+  {
+    "slug": "unas",
+    "name": "Manicura y pedicura",
+    "short": "Cuidado de las uñas, las cutículas y la piel circundante.",
+    "summary": "La manicura incluye servicios como el cuidado de cutículas, limado y esmaltado de uñas. Por su parte, la pedicura no solo se ocupa de la estética de los pies, sino que también garantiza la eliminación de callosidades, el cuidado de la piel y la mejora de la circulación.",
+    "image": null,
+    "heading": "Uñas",
+    "intro": [
+      "Estos tratamientos están diseñados para embellecer y cuidar las manos y los pies, promoviendo la salud y el bienestar de la piel y las uñas. Combinan técnicas de cuidado estético y prácticas higiénicas, con atención especializada para preservar la salud y el atractivo de cada detalle.",
+      "Las sesiones de manicura y pedicura realzan la apariencia y ayudan a relajar y revitalizar, favoreciendo la suavidad y la hidratación de la piel. Son ideales para quienes buscan un momento de autocuidado y bienestar."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Manicura", "text": "Con nuestra manicura llevamos el cuidado de tus manos a otro nivel. A través de técnicas precisas y movimientos suaves, damos forma, pulimos y embellecemos cada uña, cuidando la piel y las cutículas para realzar la belleza natural de tus manos." },
+      { "title": "Pedicura", "text": "En la pedicura ponemos especial atención en el cuidado y la relajación de tus pies. Desde la limpieza profunda hasta el tratamiento de cada uña y la hidratación de la piel, buscamos una experiencia que relaje y rejuvenezca, y que devuelva a tus pies la sensación de frescura." }
+    ]
+  },
+  {
+    "slug": "lifting-de-cejas-y-pestanas",
+    "name": "Lifting de cejas y pestañas",
+    "short": "Elevar y dar forma. Proporcionar un efecto de mayor longitud y definición.",
+    "summary": "Una forma efectiva de realzar la mirada y aportar un efecto rejuvenecedor al rostro. Este procedimiento, que levanta y define tanto las cejas como las pestañas, permite conseguir una expresión más abierta y fresca, adaptándose a las características faciales de cada cliente.",
+    "image": null,
+    "heading": "Lifting de cejas y pestañas",
+    "intro": [
+      "El lifting de cejas y pestañas es un tratamiento estético que realza la mirada al combinar la elevación de las cejas con el rizado y tintado de las pestañas, logrando un efecto de apertura y frescura en el rostro.",
+      "Este procedimiento no invasivo redefine la forma de las cejas, proporcionando una apariencia más despierta, mientras que el rizado de pestañas resalta la belleza natural de los ojos sin necesidad de excesivo maquillaje. Ideal para quienes buscan un cambio estético de bajo mantenimiento, sus resultados pueden durar varias semanas y se adaptan a diferentes tipos de rostros y estilos.",
+      "En definitiva, este tratamiento no solo mejora la estética facial, sino que también contribuye a aumentar la confianza y el bienestar personal."
+    ],
+    "lists": [],
+    "closing": "",
+    "sections": [
+      { "title": "Pestañas largas y definidas", "text": "A través de cuidadosos procedimientos y productos especializados, te ayudaremos a realzar tu mirada con un lifting de cejas y pestañas que resalte tu belleza natural. Ideal para quienes buscan un cambio sutil pero impactante, este tratamiento transformará tu expresión y te dará una apariencia fresca y despierta." }
+    ]
+  }
+]

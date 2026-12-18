@@ -1,0 +1,13 @@
+{
+  "name": "capricho-y-bienestar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de Capricho Estética, Masajes y Bienestar (Valencia)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}
