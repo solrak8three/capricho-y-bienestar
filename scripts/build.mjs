@@ -69,5 +69,6 @@ await writeFile(
 );
 await writeFile(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 await writeFile(join(OUT, '.nojekyll'), '');
+await writeFile(join(OUT, 'CNAME'), `${new URL(site.url).hostname}\n`);
 
 console.log(`${pages.length + 1} páginas generadas en docs/`);
