@@ -41,7 +41,11 @@ export function layout({ site, treatments, page, body }) {
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${site.url}/assets/img/fotos/terapeuta.jpg">
+  <meta property="og:image" content="${site.url}/assets/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cristina realizando un tratamiento facial en Capricho">
+  <meta name="twitter:card" content="summary_large_image">
   ${page.noindex ? '<meta name="robots" content="noindex">' : ''}${page.businessSchema ? businessSchema(site) : ''}
 </head>
 <body>
