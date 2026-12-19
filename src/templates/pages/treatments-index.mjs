@@ -10,7 +10,6 @@ export function treatmentsIndex({ site, treatments }) {
     <section class="page-head">
       <div class="wrap">
         ${crumbs([{ label: 'Inicio', href: href('') }, { label: 'Tratamientos' }])}
-        <span class="eyebrow">Tratamientos</span>
         <h1>Tratamientos por disciplina</h1>
       </div>
     </section>
@@ -19,7 +18,7 @@ export function treatmentsIndex({ site, treatments }) {
         ${treatments
           .map(
             (t) => `<article>
-          <h3><a href="${href(`tratamientos/${t.slug}/`)}">${esc(t.name)}</a></h3>
+          <h2><a href="${href(`tratamientos/${t.slug}/`)}">${esc(t.name)}</a></h2>
           <p>${esc(t.summary)}</p>
           <a class="more" href="${href(`tratamientos/${t.slug}/`)}">Más información</a>
         </article>`,

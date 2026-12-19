@@ -15,7 +15,6 @@ export function treatmentPage({ site, treatment: t }) {
           { label: 'Tratamientos', href: href('tratamientos/') },
           { label: t.name },
         ])}
-        <span class="eyebrow">Tratamientos</span>
         <h1>${esc(t.heading)}</h1>
       </div>
     </section>
@@ -28,14 +27,14 @@ export function treatmentPage({ site, treatment: t }) {
         ${
           t.lists.length
             ? `<div class="twocol spaced">${t.lists
-                .map((l) => `<div><h3>${esc(l.title)}</h3><ul>${l.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`)
+                .map((l) => `<div><h2>${esc(l.title)}</h2><ul>${l.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`)
                 .join('')}</div>`
             : ''
         }
         ${
           t.sections.length
             ? `<div class="services spaced">${t.sections
-                .map((s) => `<article><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></article>`)
+                .map((s) => `<article><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p></article>`)
                 .join('\n        ')}</div>`
             : ''
         }

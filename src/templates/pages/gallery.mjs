@@ -10,7 +10,6 @@ export function gallery({ site, photos }) {
     <section class="page-head">
       <div class="wrap">
         ${crumbs([{ label: 'Inicio', href: href('') }, { label: 'Galería' }])}
-        <span class="eyebrow">Galería</span>
         <h1>Un vistazo a Capricho</h1>
         <p class="credit">Fotografías: ${site.photoCredit}</p>
       </div>

@@ -11,7 +11,6 @@ export function contact({ site }) {
     <section class="page-head">
       <div class="wrap">
         ${crumbs([{ label: 'Inicio', href: href('') }, { label: 'Contacto' }])}
-        <span class="eyebrow">Contacto</span>
         <h1>¡Hablemos!</h1>
         <p class="lead">Si tienes cualquier duda sobre nuestros servicios o quieres pedir cita, escríbenos por WhatsApp. Nuestro equipo estará encantado de ayudarte.</p>
       </div>
