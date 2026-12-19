@@ -151,6 +151,10 @@ blockquote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; t
 .footer-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; padding-block: 1.2rem; }
 .footer-bar p { margin: 0; }
 .footer-bar a { color: var(--muted); }
+.footer-funding { background: #fff; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); text-align: center; }
+.footer-funding .wrap { padding-block: 1.2rem; }
+.footer-funding p { margin: 0 0 .8rem; }
+.footer-funding img { margin-inline: auto; }
 .footer-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
 
 /* Barra fija de contacto (solo móvil) */

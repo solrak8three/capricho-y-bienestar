@@ -83,6 +83,12 @@ export function footer({ site, href, treatments, treatment }) {
       <p>Fotografías: ${esc(site.photoCredit)}</p>
     </div>
   </div>
+  <div class="footer-funding">
+    <div class="wrap">
+      <p>Programa Kit Digital cofinanciado por los fondos Next Generation (EU) del Mecanismo de Recuperación y Resiliencia</p>
+      <img src="${href('assets/img/kit-digital.png')}" width="1000" height="61" alt="Gobierno de España, Red.es, Kit Digital, Plan de Recuperación, Transformación y Resiliencia. Financiado por la Unión Europea, NextGenerationEU" loading="lazy">
+    </div>
+  </div>
 </footer>`;
 }
 
