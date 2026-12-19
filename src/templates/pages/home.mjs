@@ -5,28 +5,19 @@ const POPULAR = [
     slug: 'indiba',
     name: 'INDIBA',
     image: 'dsc-8458',
-    text: [
-      'Descubre los beneficios del tratamiento INDIBA en nuestro centro, la tecnología de radiofrecuencia más avanzada para el rejuvenecimiento, la remodelación corporal y la recuperación física.',
-      'Gracias a su exclusiva tecnología Proionic®, INDIBA estimula los procesos naturales del cuerpo, mejorando la circulación, regenerando los tejidos y reduciendo la inflamación desde la primera sesión.',
-    ],
+    text: 'Descubre los beneficios del tratamiento INDIBA en nuestro centro, la tecnología de radiofrecuencia más avanzada para el rejuvenecimiento, la remodelación corporal y la recuperación física.',
   },
   {
     slug: 'luz-pulsada',
     name: 'Fotodepilación IPL',
     image: 'dsc-8574',
-    text: [
-      'Tratamiento estético no invasivo que utiliza una tecnología de luz para eliminar el vello no deseado. A diferencia de la depilación láser, IPL emite múltiples longitudes de onda de luz, lo que permite tratar áreas más grandes de la piel de manera más rápida.',
-      'La luz es absorbida por la melanina del vello, lo que provoca un calentamiento que daña los folículos pilosos y, con el tiempo, reduce el crecimiento del vello.',
-    ],
+    text: 'Tratamiento estético no invasivo que utiliza una tecnología de luz para eliminar el vello no deseado. A diferencia de la depilación láser, IPL emite múltiples longitudes de onda de luz, lo que permite tratar áreas más grandes de la piel de manera más rápida.',
   },
   {
     slug: 'tratamientos-de-cabina',
     name: 'Limpieza facial con microabrasión',
     image: 'dsc-8464',
-    text: [
-      'Tratamiento estético que utiliza un dispositivo especializado para exfoliar la piel de manera superficial, eliminando las células muertas y estimulando la regeneración celular, lo que resulta en una piel más suave y luminosa.',
-      'La acción del dispositivo ayuda a eliminar impurezas, puntos negros y el exceso de grasa, y contribuye a reducir la apariencia de poros dilatados y a mejorar la textura de la piel.',
-    ],
+    text: 'Tratamiento estético que utiliza un dispositivo especializado para exfoliar la piel de manera superficial, eliminando las células muertas y estimulando la regeneración celular, lo que resulta en una piel más suave y luminosa.',
   },
 ];
 
@@ -40,9 +31,9 @@ export function home({ site, treatments, reviews }) {
     <section class="hero">
       <div class="wrap">
         <div>
-          <span class="eyebrow">${esc(site.tagline)}</span>
-          <h1>Siéntete bien</h1>
-          <p class="lead">¡Bienvenidos a Capricho, tu salón de belleza en el corazón de Extramurs, Valencia! Aquí encontrarás un refugio de bienestar y estética, donde tus deseos de belleza se hacen realidad.</p>
+          <span class="eyebrow">Siéntete bien</span>
+          <h1>Estética y masajes en Extramurs, Valencia</h1>
+          <p class="lead">INDIBA, depilación IPL, tratamientos faciales, masajes, manicura y pedicura. Escríbenos por WhatsApp y pide tu cita.</p>
           <div class="actions">
             <a class="btn" href="${whatsappUrl(site)}" target="_blank" rel="noopener">Pedir cita</a>
             <a class="btn ghost" href="${href('tratamientos/')}">Ver tratamientos</a>
@@ -74,7 +65,7 @@ ${POPULAR.map(
         <div class="split${i % 2 ? ' reverse' : ''}">
           <div>
             <h3>${esc(p.name)}</h3>
-            ${p.text.map((t) => `<p>${esc(t)}</p>`).join('\n            ')}
+            <p>${esc(p.text)}</p>
             <a class="more" href="${href(`tratamientos/${p.slug}/`)}">Más información</a>
           </div>
           <img src="${href(`assets/img/mini/${p.image}.jpg`)}" loading="lazy" width="720" height="576" alt="${esc(p.name)} en Capricho">

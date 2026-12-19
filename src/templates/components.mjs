@@ -52,7 +52,8 @@ export function footer({ site, href, treatments, treatment }) {
       <a href="${href('')}" aria-label="${esc(site.fullName)}, inicio"><img src="${href('assets/img/logo.png')}" width="120" height="73" alt="${esc(site.name)}" loading="lazy"></a>
       <p class="footer-tagline">${esc(site.tagline)}</p>
       <ul class="footer-contact">
-        <li>${whatsappIcon}<a href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">${esc(site.phone)}</a></li>
+        <li>${whatsappIcon}<a href="${whatsappUrl(site, treatment)}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></li>
+        <li>${phoneIcon}<a href="tel:+${site.whatsapp}">Llamar: ${esc(site.phone)}</a></li>
         <li>${pinIcon}<span>${site.address.map(esc).join(', ')}<br><a href="${esc(site.map)}" target="_blank" rel="noopener">Cómo llegar</a></span></li>
         <li>${smallInstagramIcon}<a href="${instagramUrl(site)}" target="_blank" rel="noopener">@${esc(site.instagram)}</a></li>
       </ul>
