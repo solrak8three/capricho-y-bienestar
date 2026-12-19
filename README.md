@@ -22,8 +22,10 @@ src/
     img/                Logo, favicon y fotos (fotos/ a 1600 px, mini/ a 720 px)
 scripts/
   build.mjs           Genera docs/ a partir de src/
+  check.mjs           Comprueba docs/ (enlaces, títulos, sitemap) antes de publicar
   serve.mjs           Servidor local para ver docs/
-docs/                 Salida generada: es lo que publica GitHub Pages
+docs/                 Salida generada, fuera de git
+.github/workflows/    Comprobación y publicación automáticas
 ```
 
 El flujo es siempre el mismo: **contenido (`src/content`) + plantillas (`src/templates`) → `docs/`**.
@@ -32,11 +34,20 @@ El flujo es siempre el mismo: **contenido (`src/content`) + plantillas (`src/tem
 
 ```bash
 npm run build      # genera docs/
+npm run check      # comprueba docs/
 npm run dev        # genera docs/ y lo sirve en http://localhost:8766/
 ```
 
-`docs/` se versiona: GitHub Pages publica esa carpeta de la rama `main`. Después de cambiar algo en
-`src/`, hay que ejecutar `npm run build` y commitear también `docs/`.
+## Publicar
+
+Cada push a GitHub genera la web y la comprueba. Si la rama es `main` y todo va bien, además la publica en
+`https://caprichobienestar.es`. Si algo falla, la web publicada se queda como estaba. `docs/` no se commitea.
+
+1. Crear una rama, cambiar `src/` y verlo con `npm run dev`.
+2. Subir la rama: GitHub la comprueba, sin publicar.
+3. Mergear a `main`: se publica sola.
+
+Para volver atrás, `git revert` del commit y push a `main`.
 
 ## Tareas habituales
 
@@ -50,8 +61,8 @@ npm run dev        # genera docs/ y lo sirve en http://localhost:8766/
 
 ## Dominio
 
-La URL de producción es `https://caprichobienestar.es` (`site.json`, campo `url`). Para publicar en
-GitHub Pages con ese dominio hay que añadir un fichero `docs/CNAME` y apuntar el DNS (desde DonDominio).
+La URL de producción es `https://caprichobienestar.es` (`site.json`, campo `url`). El dominio se
+configura en GitHub (Settings → Pages) y el DNS, en DonDominio.
 El repo `caprichoybienestar_web` conserva, como copia de seguridad, la web original en WordPress.
 
 ## Notas sobre el contenido
