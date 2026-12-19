@@ -3,6 +3,7 @@ import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { jpegSize } from './jpeg-size.mjs';
 import { layout } from '../src/templates/layout.mjs';
 import { redirectPage } from '../src/templates/redirect.mjs';
 import { home } from '../src/templates/pages/home.mjs';
@@ -27,6 +28,7 @@ const photos = (await readdir(join(SRC, 'assets/img/fotos')))
   .filter((f) => f.endsWith('.jpg'))
   .map((f) => f.replace('.jpg', ''))
   .sort();
+const photoSize = (name) => jpegSize(join(SRC, 'assets/img/fotos', `${name}.jpg`));
 
 const LEGAL = [
   { slug: 'aviso-legal', title: 'Aviso legal' },
@@ -35,9 +37,9 @@ const LEGAL = [
 ];
 
 const pages = [
-  home({ site, treatments, reviews }),
+  home({ site, treatments, reviews, photoSize }),
   treatmentsIndex({ site, treatments }),
-  ...treatments.map((treatment) => treatmentPage({ site, treatment })),
+  ...treatments.map((treatment) => treatmentPage({ site, treatment, photoSize })),
   gallery({ site, photos }),
   contact({ site }),
   ...(await Promise.all(

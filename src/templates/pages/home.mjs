@@ -1,4 +1,4 @@
-import { esc, whatsappUrl, treatmentCard, ctaBand } from '../components.mjs';
+import { esc, whatsappUrl, treatmentCard, ctaBand, photo } from '../components.mjs';
 
 const POPULAR = [
   {
@@ -21,7 +21,7 @@ const POPULAR = [
   },
 ];
 
-export function home({ site, treatments, reviews }) {
+export function home({ site, treatments, reviews, photoSize }) {
   return {
     path: '',
     title: '',
@@ -40,7 +40,7 @@ export function home({ site, treatments, reviews }) {
           </div>
         </div>
         <figure>
-          <img src="${href('assets/img/fotos/terapeuta.jpg')}" width="1000" height="1216" alt="Cristina realizando un tratamiento facial en Capricho">
+          ${photo({ href, name: 'terapeuta', size: photoSize('terapeuta'), alt: 'Cristina realizando un tratamiento facial en Capricho' })}
         </figure>
       </div>
     </section>

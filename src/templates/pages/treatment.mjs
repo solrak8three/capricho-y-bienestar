@@ -1,6 +1,6 @@
-import { esc, ctaBand, crumbs } from '../components.mjs';
+import { esc, ctaBand, crumbs, photo } from '../components.mjs';
 
-export function treatmentPage({ site, treatment: t }) {
+export function treatmentPage({ site, treatment: t, photoSize }) {
   return {
     path: `tratamientos/${t.slug}/`,
     title: t.seoTitle,
@@ -20,7 +20,7 @@ export function treatmentPage({ site, treatment: t }) {
     </section>
     <section class="flush">
       <div class="wrap">
-        ${t.image ? `<figure class="photo"><img src="${href(`assets/img/fotos/${t.image}.jpg`)}" width="1600" height="1280" alt="${esc(t.name)} en Capricho"></figure>` : ''}
+        ${t.image ? `<figure class="photo">${photo({ href, name: t.image, size: photoSize(t.image), alt: `${t.name} en Capricho` })}</figure>` : ''}
         <div class="prose">
           ${t.intro.map((p) => `<p>${esc(p)}</p>`).join('\n          ')}
         </div>

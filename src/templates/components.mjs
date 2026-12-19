@@ -112,6 +112,11 @@ export function treatmentCard({ treatment, index, href }) {
     </a>`;
 }
 
+// Foto grande: en móvil carga la versión pequeña (mini/). El corte es el mismo de style.css para móvil.
+export function photo({ href, name, size, alt }) {
+  return `<picture><source media="(max-width: 40rem)" srcset="${href(`assets/img/mini/${name}.jpg`)}"><img src="${href(`assets/img/fotos/${name}.jpg`)}" width="${size.width}" height="${size.height}" alt="${esc(alt)}"></picture>`;
+}
+
 export function crumbs(items) {
   const parts = items.map((i) => (i.href ? `<a href="${i.href}">${esc(i.label)}</a>` : `<span>${esc(i.label)}</span>`));
   return `<p class="crumbs">${parts.join(' / ')}</p>`;

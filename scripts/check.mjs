@@ -30,7 +30,7 @@ for (const page of pages) {
   }
   if (/>\s*(undefined|null|NaN)\s*<|="(undefined|null|NaN)"|undefined/.test(html)) fail('hay un dato sin rellenar');
 
-  const refs = [...html.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]);
+  const refs = [...html.matchAll(/(?:href|src|srcset)="([^"]*)"/g)].map((m) => m[1]);
   const refresh = html.match(/content="0; url=([^"]+)"/)?.[1];
   if (refresh) refs.push(refresh);
   for (const ref of refs) {
