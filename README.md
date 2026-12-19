@@ -11,6 +11,7 @@ src/
     site.json           Datos del negocio (dirección, teléfono, WhatsApp, Instagram, URL)
     treatments.json     Los tratamientos: añadir uno aquí crea su página y su tarjeta
     reviews.json        Opiniones de la portada
+    redirects.json      Direcciones de la web antigua y a qué página llevan
     legal/*.html        Textos legales
   templates/          Cómo se pinta el contenido (funciones que devuelven HTML)
     layout.mjs          <head>, cabecera, pie: envoltorio común

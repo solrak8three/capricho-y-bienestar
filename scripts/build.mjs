@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { layout } from '../src/templates/layout.mjs';
+import { redirectPage } from '../src/templates/redirect.mjs';
 import { home } from '../src/templates/pages/home.mjs';
 import { treatmentsIndex } from '../src/templates/pages/treatments-index.mjs';
 import { treatmentPage } from '../src/templates/pages/treatment.mjs';
@@ -21,6 +22,7 @@ const readText = (path) => readFile(join(SRC, path), 'utf8');
 const site = await readJson('site.json');
 const treatments = await readJson('treatments.json');
 const reviews = await readJson('reviews.json');
+const redirects = await readJson('redirects.json');
 const photos = (await readdir(join(SRC, 'assets/img/fotos')))
   .filter((f) => f.endsWith('.jpg'))
   .map((f) => f.replace('.jpg', ''))
@@ -60,6 +62,13 @@ for (const page of [...pages, notFound]) {
   const file = join(OUT, page.file ?? `${page.path}index.html`);
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, layout({ site, treatments, page, body: page.body }));
+}
+
+for (const [from, to] of Object.entries(redirects)) {
+  if (!pages.some((p) => p.path === to)) throw new Error(`Redirección a una página que no existe: ${to}`);
+  if (pages.some((p) => p.path === from)) throw new Error(`La redirección pisaría una página: ${from}`);
+  await mkdir(join(OUT, from), { recursive: true });
+  await writeFile(join(OUT, from, 'index.html'), redirectPage({ site, from, to }));
 }
 
 const urls = pages.map((p) => `  <url><loc>${site.url}/${p.path}</loc></url>`).join('\n');
