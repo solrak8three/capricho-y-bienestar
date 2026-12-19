@@ -3,9 +3,10 @@ import { instagramUrl, esc, whatsappUrl, crumbs } from '../components.mjs';
 export function contact({ site }) {
   return {
     path: 'contacto/',
-    title: 'Contacto',
+    title: 'Contacto y dirección en Extramurs, Valencia',
     description: 'Contacta con Capricho por WhatsApp para pedir cita. Calle Marqués de Zenete, 23, Extramurs, Valencia.',
     section: 'contacto',
+    businessSchema: true,
     body: ({ href }) => `
     <section class="page-head">
       <div class="wrap">

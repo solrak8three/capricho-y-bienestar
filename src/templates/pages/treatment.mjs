@@ -3,8 +3,8 @@ import { esc, ctaBand, crumbs } from '../components.mjs';
 export function treatmentPage({ site, treatment: t }) {
   return {
     path: `tratamientos/${t.slug}/`,
-    title: t.name,
-    description: t.summary.slice(0, 160),
+    title: t.seoTitle,
+    description: t.seoDescription,
     section: 'tratamientos',
     treatment: t,
     body: ({ href }) => `

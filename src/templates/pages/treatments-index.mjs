@@ -3,7 +3,7 @@ import { esc, ctaBand, crumbs } from '../components.mjs';
 export function treatmentsIndex({ site, treatments }) {
   return {
     path: 'tratamientos/',
-    title: 'Tratamientos',
+    title: 'Tratamientos de estética en Valencia',
     description: 'Tratamientos de estética facial y corporal en Valencia: INDIBA, luz pulsada, cabina, Dermapen, quiromasaje, manicura y pedicura, lifting de cejas y pestañas.',
     section: 'tratamientos',
     body: ({ href }) => `

@@ -44,6 +44,7 @@ npm run dev        # genera docs/ y lo sirve en http://localhost:8766/
 - **Cambiar teléfono, dirección o Instagram:** `src/content/site.json`.
 - **Añadir un tratamiento:** nueva entrada en `treatments.json`; si lleva foto, ponerla en
   `src/assets/img/fotos/` y `mini/`, y poner su nombre (sin `.jpg`) en `image`.
+- **Título y descripción en Google de un tratamiento:** `seoTitle` y `seoDescription` en `treatments.json`.
 - **Añadir fotos a la galería:** copiarlas a `src/assets/img/fotos/` y `mini/`; la galería lee la carpeta.
 - **Colores y tipografías:** variables al principio de `src/assets/css/style.css`.
 

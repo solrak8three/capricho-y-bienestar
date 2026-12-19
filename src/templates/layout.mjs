@@ -1,4 +1,22 @@
-import { esc, header, footer, mobileBar } from './components.mjs';
+import { esc, header, footer, instagramUrl, mobileBar } from './components.mjs';
+
+// Datos del negocio para buscadores (schema.org).
+const businessSchema = (site) => {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'BeautySalon',
+    '@id': `${site.url}/#negocio`,
+    name: site.fullName,
+    description: site.description,
+    url: `${site.url}/`,
+    telephone: `+${site.whatsapp}`,
+    image: `${site.url}/assets/img/fotos/terapeuta.jpg`,
+    logo: `${site.url}/assets/img/logo.png`,
+    address: { '@type': 'PostalAddress', ...site.postalAddress },
+    sameAs: [instagramUrl(site)],
+  };
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+};
 
 // Envoltorio común de todas las páginas: <head>, cabecera, contenido y pie.
 export function layout({ site, treatments, page, body }) {
@@ -24,7 +42,7 @@ export function layout({ site, treatments, page, body }) {
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${site.url}/assets/img/fotos/terapeuta.jpg">
-  ${page.noindex ? '<meta name="robots" content="noindex">' : ''}
+  ${page.noindex ? '<meta name="robots" content="noindex">' : ''}${page.businessSchema ? businessSchema(site) : ''}
 </head>
 <body>
   <a class="skip" href="#contenido">Ir al contenido</a>

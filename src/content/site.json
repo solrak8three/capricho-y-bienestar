@@ -8,6 +8,12 @@
     "(chaflán, Extramurs)",
     "46007 Valencia"
   ],
+  "postalAddress": {
+    "streetAddress": "Calle Marqués de Zenete, 23",
+    "postalCode": "46007",
+    "addressLocality": "Valencia",
+    "addressCountry": "ES"
+  },
   "phone": "617 038 732",
   "whatsapp": "34617038732",
   "whatsappText": "Hola, me gustaría pedir cita",

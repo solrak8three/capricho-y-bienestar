@@ -35,6 +35,7 @@ export function home({ site, treatments, reviews }) {
     path: '',
     title: '',
     section: 'inicio',
+    businessSchema: true,
     body: ({ href }) => `
     <section class="hero">
       <div class="wrap">
